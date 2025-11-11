@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf)
+      format("truetype");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./assets/fonts/Poppins/Poppins-Bold.ttf)format("truetype");
+      
+}
+
+@theme {
+  
+  --color-Navy-850: hsl(217, 28%, 15%);
+  --color-Navy-900: hsl(218, 28%, 13%);
+  --color-Navy-950: hsl(216, 53%, 9%);
+  --color-Navy-800: hsl(219, 30%, 18%);
+  --color-Teal-200: hsl(176, 68%, 64%);
+  --color-Cyan-500: hsl(198, 60%, 50%);
+  --color-Red-500: hsl(0, 100%, 63%);
+  --color-White: hsl(0, 0%, 100%);
+
+  --color-Gray-50: hsl(210, 36%, 96%);
+  --color-Gray-200: hsl(214, 32%, 91%);
+  --color-Gray-400: hsl(215, 16%, 47%);
+  --color-Gray-700: hsl(217, 19%, 27%);
+  --color-Blue-500: hsl(217, 91%, 60%);
+  --color-Yellow-400: hsl(45, 93%, 57%);
+  --color-Green-500: hsl(142, 70%, 45%);
+  --color-Pink-500: hsl(330, 81%, 60%);
+
+  --color-Dark-Primary: hsl(222, 47%, 11%);
+  --color-Dark-Secondary: hsl(222, 47%, 17%);
+  --color-Dark-Accent: hsl(217, 91%, 60%);
+  --color-Text-Light: hsl(0, 0%, 100%);
+
+
+  --font-Inter: "Inter";
+  --font-Poppins: "Poppins";
+}
+
+body {
+  @apply font-Poppins bg-gray-50 text-black;
+}
